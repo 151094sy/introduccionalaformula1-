@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Campeones de Fórmula 1</title>
+
+<style>
+
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: url("multimedias/fondo-de-campeones.jpg") no-repeat center center fixed;
+        background-size: cover;
+        color: white;
+    }
+
+    /* Capa oscura para que se vea el texto */
+    .overlay {
+        background-color: rgba(0,0,0,0.5);
+        min-height: 100vh;
+        padding: 30px;
+    }
+
+    h1 {
+        text-align: center;
+        color: gold;
+        text-shadow: 2px 2px 5px black;
+        margin-bottom: 40px;
+    }
+
+    /* Contenedor de las dos listas */
+    .contenedor {
+        display: flex;
+        justify-content: space-between;
+        gap: 30px;
+        max-width: 1200px;
+        margin: auto;
+        flex-wrap: wrap;
+    }
+
+    /* Estilo de cada lista */
+    .lista {
+        width: 45%;
+        background-color: rgba(0,0,0,0.7);
+        padding: 20px;
+        border-radius: 15px;
+        box-shadow: 0 0 10px black;
+    }
+
+    .lista h2 {
+        text-align: center;
+        color: gold;
+    }
+
+    .lista ul {
+        list-style: none;
+        padding: 0;
+    }
+
+    .lista li {
+        padding: 12px;
+        margin: 10px 0;
+        background-color: rgba(255,255,255,0.1);
+        border-left: 4px solid gold;
+        border-radius: 8px;
+        transition: 0.3s;
+    }
+
+    .lista li:hover {
+        background-color: rgba(255,215,0,0.2);
+        transform: translateX(5px);
+    }
+
+    /* Botón */
+    .boton-regreso {
+        text-align: center;
+        margin-top: 40px;
+    }
+
+    .boton-regreso a {
+        display: inline-block;
+        padding: 15px 35px;
+        background-color: gold;
+        color: black;
+        text-decoration: none;
+        font-weight: bold;
+        border-radius: 10px;
+        transition: 0.3s;
+    }
+
+    .boton-regreso a:hover {
+        background-color: white;
+        transform: scale(1.05);
+    }
+
+    /* Botón música */
+    .btn-musica {
+        position: fixed;
+        top: 10px;
+        left: 10px;
+        padding: 10px 20px;
+        background: #FF1801;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        font-weight: bold;
+        cursor: pointer;
+        z-index: 999;
+    }
+
+    /* Logo */
+    .logo {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+    }
+
+</style>
+</head>
+
+<body>
+
+<!-- Música -->
+<audio id="musica" loop>
+    <source src="D:\multimedias/f1.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Botón música -->
+<button class="btn-musica"
+onclick="document.getElementById('musica').play()">
+🔊 ACTIVAR SONIDO 🏎️
+</button>
+
+<div class="overlay">
+
+    <h1>CAMPEONES DE FÓRMULA 1</h1>
+
+    <div class="contenedor">
+
+        <!-- Lista izquierda -->
+        <div class="lista">
+            <h2>Pilotos Legendarios</h2>
+
+    <ul>
+
+        <li>
+            <a href="https://es.scribd.com/document/810239884/Michael-Schumacher" target="_blank">
+                Michael Schumacher
+            </a>
+        </li>
+
+            <li>
+            <a href="https://es.scribd.com/doc/217272202/Ayrton-Senna" target="_blank">
+                Ayrton Senna
+            </a>
+        </li>
+               
+               <li>
+            <a href="https://es.scribd.com/presentation/657630767/INVESTIGACION-DE-Sebastian-Vettel" target="_blank">
+                Sebastian Vettel
+            </a>
+        </li>
+                
+               <li>
+            <a href="https://es.scribd.com/document/586445383/Niki-Lauda" target="_blank">
+                Niki Lauda
+            </a>
+        </li>
+               
+                      <li>
+            <a href="https://es.scribd.com/doc/265185960/Fangio?_gl=1%2Ahn8waf%2A_up%2AMQ..%2A_ga%2AMTg2ODU2OTQzLjE3Nzk2NjM0MzQ.%2A_ga_Z4ZC50DED6%2AczE3Nzk2NjM0MzIkbzEkZzEkdDE3Nzk2NjM0MzIkajYwJGwwJGgw%2A_ga_8KZ8BV0P5W%2AczE3Nzk2NjM0MzIkbzEkZzEkdDE3Nzk2NjM0MzIkajYwJGwwJGgw" target="_blank">
+               Juan Manuel Fangio
+            </a>
+        </li>
+              
+                
+            </ul>
+        </div>
+
+        <!-- Lista derecha -->
+        <div class="lista">
+            <h2>Pilotos Actuales</h2>
+            <ul>
+                <li>
+            <a href="https://es.scribd.com/document/984534508/Kimi-Antonelli?_gl=1*1jqfl5u*_up*MQ..*_ga*MTgxOTk4NzQ3NC4xNzc5NjY1MzA2*_ga_Z4ZC50DED6*czE3Nzk2NjUzMDYkbzEkZzEkdDE3Nzk2NjUzMDYkajYwJGwwJGgw*_ga_8KZ8BV0P5W*czE3Nzk2NjUzMDYkbzEkZzEkdDE3Nzk2NjUzMDYkajYwJGwwJGgw" target="_blank">
+               Kimi Antonelli
+            </a>
+        </li>
+                <li>
+<a href="https://www.instagram.com/reel/DKZZ_48R_So/">
+          Charles Leclerc
+     </a>
+                </li>
+
+                 
+               <li>
+            <a href="https://es.scribd.com/document/673205025/Biografia-de-Max-Verstappen-Buscar-Con-Google" target="_blank">
+                Max Verstappen
+            </a>
+        </li>
+                
+                  <li>
+            <a href="https://es.scribd.com/document/654791729/biografia-checo"_blank">
+                Checo Perez
+            </a>
+        </li>
+              
+                 <li>
+            <a href="https://es.scribd.com/document/911005335/Quien-Es-Franco-Colapinto?_gl=1*o7p1be*_up*MQ..*_ga*NzkwNTEwOTEuMTc3OTY2NjM4OA..*_ga_Z4ZC50DED6*czE3Nzk2NjYzOTAkbzEkZzEkdDE3Nzk2NjYzOTAkajYwJGwwJGgw*_ga_8KZ8BV0P5W*czE3Nzk2NjYzOTAkbzEkZzEkdDE3Nzk2NjYzOTAkajYwJGwwJGgw"_blank">
+                Franco Colapinto
+            </a>
+        </li>
+                
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- Botón regreso -->
+    <div class="boton-regreso">
+        <a href="file:///D:/pagina%20web/index.html">
+            VOLVER AL MENÚ PRINCIPAL
+        </a>
+    </div>
+
+</div>
+
+<!-- Logo -->
+<a href="index.html" class="logo">
+    <img src="multimedias/logo.png" height="60">
+</a>
+
+</body>
+</html>

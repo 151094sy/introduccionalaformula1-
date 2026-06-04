@@ -1,0 +1,310 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reseñas F1</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+
+  background: url("D:/multimedias/fondo de reseña.jpg") no-repeat center center fixed;
+  background-size: cover;
+
+  animation: lucesF1 2s infinite alternate;
+}
+
+@keyframes lucesF1 {
+  0% {
+    box-shadow: inset 0 0 50px rgba(255, 0, 0, 0.2);
+  }
+  100% {
+    box-shadow: inset 0 0 120px rgba(255, 0, 0, 0.7);
+  }
+}
+
+/* Oscurecer fondo */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.65);
+  z-index: -1;
+}
+
+header {
+  background: rgba(225, 6, 0, 0.9);
+  padding: 20px;
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  box-shadow: 0 0 25px red;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+.form-box {
+  background: rgba(17, 24, 39, 0.85);
+  backdrop-filter: blur(8px);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(225, 6, 0, 0.6);
+  margin-bottom: 20px;
+}
+
+input,
+textarea {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px 15px;
+  background: #e10600;
+  border: none;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ff1c0a;
+  transform: scale(1.05);
+}
+
+.reviews {
+  margin-top: 20px;
+}
+
+.review {
+  background: rgba(31, 41, 55, 0.85);
+  backdrop-filter: blur(6px);
+  padding: 15px;
+  border-left: 5px solid #e10600;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+.review h3 {
+  margin: 0;
+  color: #ffcc00;
+}
+
+.review small {
+  color: #bbb;
+}
+
+.back-btn {
+  display: inline-block;
+  margin: 15px 0;
+  padding: 10px 15px;
+  background: rgba(255,255,255,0.1);
+  border: 1px solid white;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background: white;
+  color: black;
+}
+
+/* 🎵 Botón Música */
+.music-btn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  font-size: 28px;
+  background: #e10600;
+  color: white;
+  border: none;
+  cursor: pointer;
+  z-index: 999;
+  box-shadow: 0 0 25px red;
+}
+
+.music-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 40px red;
+}
+
+/* 🚦 Semáforo F1 */
+.start-lights {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.start-lights span {
+  width: 35px;
+  height: 35px;
+  background: red;
+  border-radius: 50%;
+  box-shadow: 0 0 20px red;
+  animation: semaforo 1s infinite alternate;
+}
+
+.start-lights span:nth-child(2){
+  animation-delay: 0.2s;
+}
+
+.start-lights span:nth-child(3){
+  animation-delay: 0.4s;
+}
+
+.start-lights span:nth-child(4){
+  animation-delay: 0.6s;
+}
+
+.start-lights span:nth-child(5){
+  animation-delay: 0.8s;
+}
+
+@keyframes semaforo {
+  from {
+    opacity: 0.3;
+  }
+  to {
+    opacity: 1;
+    box-shadow: 0 0 45px red;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🎵 Música -->
+<audio id="bgMusic" loop>
+  <source src="D:\multimedias/jazz.mp3" type="audio/mpeg">
+</audio>
+
+<button class="music-btn" onclick="toggleMusic()">
+  🎵
+</button>
+
+<header>
+  🏁 Reseñas del Mundo F1 🏎️
+</header>
+
+<div class="container">
+
+  <!-- 🚦 Luces de salida -->
+  <div class="start-lights">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <a class="back-btn" href="file:///D:/pagina%20web/index.html">
+    ⬅ Volver al menú
+  </a>
+
+  <div class="form-box">
+    <h2>Deja tu reseña</h2>
+
+    <input
+      type="text"
+      id="name"
+      placeholder="Tu nombre"
+    >
+
+    <textarea
+      id="comment"
+      rows="4"
+      placeholder="Escribe tu opinión sobre la F1..."
+    ></textarea>
+
+    <button onclick="addReview()">
+      Publicar reseña
+    </button>
+  </div>
+
+  <div class="reviews" id="reviews">
+    <h2>Reseñas</h2>
+  </div>
+
+</div>
+
+<script>
+function addReview() {
+
+  const name =
+    document.getElementById("name").value;
+
+  const comment =
+    document.getElementById("comment").value;
+
+  const reviews =
+    document.getElementById("reviews");
+
+  if (!name || !comment) {
+    alert("Por favor completa todos los campos");
+    return;
+  }
+
+  const review =
+    document.createElement("div");
+
+  review.classList.add("review");
+
+  const date =
+    new Date().toLocaleString();
+
+  review.innerHTML = `
+    <h3>${name}</h3>
+    <small>${date}</small>
+    <p>${comment}</p>
+  `;
+
+  reviews.appendChild(review);
+
+  document.getElementById("name").value = "";
+  document.getElementById("comment").value = "";
+}
+
+/* 🎵 Música */
+const music =
+  document.getElementById("bgMusic");
+
+function toggleMusic() {
+
+  if (music.paused) {
+    music.play();
+  } else {
+    music.pause();
+  }
+
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PILOTOS EN PARRILLA</title>
+
+    <style>
+
+        body{
+            margin: 0;
+            padding: 20px;
+            background-color: #6C6C6C;
+            font-family: Arial, sans-serif;
+            color: white;
+        }
+
+        h1{
+            text-align: center;
+            font-size: 45px;
+            margin-bottom: 30px;
+            color: #FFD700;
+        }
+
+        /* BOTONES */
+        .botones{
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        button{
+            background-color: #FFD700;
+            color: black;
+            border: none;
+            padding: 15px 25px;
+            margin: 10px;
+            font-size: 20px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover{
+            background-color: white;
+        }
+
+        /* CONTENEDOR DE IMÁGENES */
+        .contenedor{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+        }
+
+        /* TARJETAS */
+        .tarjeta{
+            background-color: #4d4d4d;
+            padding: 15px;
+            border-radius: 15px;
+            text-align: center;
+            width: 260px;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.5);
+        }
+
+        .tarjeta img{
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+
+            /* IMAGEN OCULTA */
+            opacity: 0;
+            transition: opacity 0.5s ease, transform 0.3s ease;
+        }
+
+        /* REVELAR IMAGEN AL PASAR EL CURSOR */
+        .tarjeta:hover img{
+            opacity: 1;
+            transform: scale(1.05);
+        }
+
+        .tarjeta p{
+            font-size: 22px;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        /* QUITAR SUBRAYADO DE LINKS */
+        .tarjeta a{
+            text-decoration: none;
+            color: white;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- AUDIO -->
+    <audio id="musica">
+        <source src="D:\multimedias/badboys.mp3" type="audio/mpeg">
+        Tu navegador no soporta audio.
+    </audio>
+
+    <!-- BOTONES -->
+    <div class="botones">
+
+        <!-- BOTÓN MÚSICA -->
+        <button onclick="document.getElementById('musica').play()">
+            ▶ Música
+        </button>
+
+        <!-- BOTÓN REGRESO -->
+        <a href="file:///D:/pagina%20web/index.html">
+            <button>
+                ⬅ Regresar
+            </button>
+        </a>
+
+    </div>
+
+    <h1>PILOTOS EN PARRILLA</h1>
+
+    <!-- CONTENEDOR -->
+    <div class="contenedor">
+
+        <!-- ALPINE -->
+        <div class="tarjeta">
+            <a href="https://www.alpinef1.com/" target="_blank">
+                <img src="D:\multimedias/alpine.jpg" alt="Alpine">
+                <p>Alpine</p>
+            </a>
+        </div>
+
+        <!-- ASTON MARTIN -->
+        <div class="tarjeta">
+            <a href="https://www.astonmartinf1.com/" target="_blank">
+                <img src="D:\multimedias/aston martin pilotos.jpg" alt="Aston Martin">
+                <p>Aston Martin</p>
+            </a>
+        </div>
+
+        <!-- AUDI -->
+        <div class="tarjeta">
+            <a href="https://www.audi.com/" target="_blank">
+                <img src="D:\multimedias/audi pilotos.jpg" alt="Audi">
+                <p>Audi</p>
+            </a>
+        </div>
+
+        <!-- CADILLAC -->
+        <div class="tarjeta">
+            <a href="https://www.cadillacf1team.com/" target="_blank">
+                <img src="D:\multimedias/cadilac.jpg" alt="Cadillac">
+                <p>Cadillac</p>
+            </a>
+        </div>
+
+        <!-- FERRARI -->
+        <div class="tarjeta">
+            <a href="https://www.ferrari.com/formula1" target="_blank">
+                <img src="D:\multimedias/ferrari pilotos.jpg" alt="Ferrari">
+                <p>Ferrari</p>
+            </a>
+        </div>
+
+        <!-- RED BULL -->
+        <div class="tarjeta">
+            <a href="https://www.redbullracing.com/" target="_blank">
+                <img src="D:\multimedias/red bull pilotos.jpg" alt="Red Bull">
+                <p>Red Bull</p>
+            </a>
+        </div>
+
+        <!-- HAAS -->
+        <div class="tarjeta">
+            <a href="https://www.haasf1team.com/" target="_blank">
+                <img src="D:\multimedias/haas pilotos.jpg" alt="Haas">
+                <p>Haas</p>
+            </a>
+        </div>
+
+        <!-- MERCEDES -->
+        <div class="tarjeta">
+            <a href="https://www.mercedesamgf1.com/" target="_blank">
+                <img src="D:\multimedias/mercedes.jpg" alt="Mercedes">
+                <p>Mercedes</p>
+            </a>
+        </div>
+
+        <!-- MCLAREN -->
+        <div class="tarjeta">
+            <a href="https://www.mclaren.com/racing/" target="_blank">
+                <img src="D:\multimedias/mclaren.jpg" alt="McLaren">
+                <p>McLaren</p>
+            </a>
+        </div>
+
+        <!-- WILLIAMS -->
+        <div class="tarjeta">
+            <a href="https://www.williamsf1.com/" target="_blank">
+                <img src="D:\multimedias/williams pilotos.jpg" alt="Williams">
+                <p>Williams</p>
+            </a>
+        </div>
+
+        <!-- VISA CASH APP -->
+        <div class="tarjeta">
+            <a href="https://www.visacashapprb.com/" target="_blank">
+                <img src="D:\multimedias/visa cash pilotos.jpg" alt="Visa Cash App">
+                <p>Visa Cash App RB</p>
+            </a>
+        </div>
+
+    </div>
+
+</body>
+</html>
